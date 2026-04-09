@@ -202,22 +202,12 @@ input, select, textarea { font-family: inherit; }
   display: flex; align-items: center; justify-content: space-between;
   height: 100%; gap: 2rem;
 }
-.nav-logo-img {
-  height: 56px; width: 56px; object-fit: contain; flex-shrink: 0;
-}
-
-/* Text wordmark in lieu of a logo image */
-.nav-wordmark {
-  display: inline-flex; align-items: baseline; gap: 0.3rem; flex-shrink: 0;
-  text-decoration: none; line-height: 1;
-}
-.nav-wordmark-tw {
-  font-family: var(--font-display); font-size: 1.45rem; font-weight: 900;
-  color: var(--red); letter-spacing: -0.02em;
-}
-.nav-wordmark-rest {
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--text-2);
+.nav-logo-link { display: flex; align-items: center; gap: 0.6rem; flex-shrink: 0; text-decoration: none; }
+.nav-logo-img { height: 56px; width: 56px; object-fit: contain; flex-shrink: 0; }
+.nav-brand-name {
+  font-family: var(--font-display); font-size: 1.05rem; font-weight: 700;
+  color: var(--text); letter-spacing: -0.01em; line-height: 1.2;
+  white-space: nowrap;
 }
 .nav-links { display: flex; align-items: center; gap: 2rem; }
 .nav-links a {
@@ -612,17 +602,16 @@ input, select, textarea { font-family: inherit; }
 .footer-brand-logo { height: 80px; width: 80px; object-fit: contain; margin-bottom: 1.25rem; display: block; }
 .footer-brand p { font-size: 0.82rem; line-height: 1.75; color: var(--text-muted); max-width: 260px; }
 
-/* Footer text wordmark */
-.footer-wordmark {
-  display: inline-flex; align-items: baseline; gap: 0.3rem; margin-bottom: 1.1rem;
+/* Footer logo + brand name */
+.footer-logo-wrap {
+  display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1.1rem;
 }
-.footer-wordmark-tw {
-  font-family: var(--font-display); font-size: 1.6rem; font-weight: 900;
-  color: var(--red); letter-spacing: -0.02em;
+.footer-logo-img {
+  height: 52px; width: 52px; object-fit: contain; flex-shrink: 0;
 }
-.footer-wordmark-rest {
-  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--text-muted);
+.footer-brand-name {
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 700;
+  color: var(--text); line-height: 1.2;
 }
 .footer-phone { display: inline-block; margin-top: 0.75rem; font-size: 1rem; font-weight: 700; color: var(--red); transition: color var(--transition); }
 .footer-phone:hover { color: var(--red-hover); }
@@ -633,10 +622,9 @@ input, select, textarea { font-family: inherit; }
 .footer-services span { font-size: 0.8rem; color: var(--text-muted); }
 .footer-cta-col { display: flex; flex-direction: column; gap: 0.75rem; }
 .footer-cta-col p { font-size: 0.82rem; color: var(--text-muted); }
-.footer-hours { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.9rem; font-size: 0.78rem; }
-.footer-hours span:nth-child(odd) { color: var(--text-2); font-weight: 500; }
-.footer-hours span:nth-child(even) { color: var(--text-muted); }
-.footer-hours .closed { color: var(--text-light); }
+.footer-contact-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.footer-contact-item { font-size: 0.82rem; color: var(--text-muted); transition: color var(--transition); }
+a.footer-contact-item:hover { color: var(--red); }
 .footer-bottom { border-top: 1px solid var(--border); padding: 1.1rem 0; }
 .footer-bottom-inner { display: flex; align-items: center; justify-content: space-between; }
 .footer-bottom p { font-size: 0.72rem; color: var(--text-light); }
@@ -701,6 +689,7 @@ input, select, textarea { font-family: inherit; }
 
   .hamburger { display: flex; }
   .nav-logo-img { height: 44px; width: 44px; }
+  .nav-brand-name { font-size: 0.88rem; }
   .nav-links {
     position: fixed; top: var(--nav-h); left: 0; right: 0;
     background: #F4F6FA;
